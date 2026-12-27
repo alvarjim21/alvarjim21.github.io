@@ -1,12 +1,531 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Portafolio - Álvaro Jiménez</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Álvaro Jiménez (alvarjim21): videojuegos publicados en itch.io, TFG en accesibilidad (Distant Promises) y prácticas del grado en desarrollo y diseño de videojuegos.">
+  <meta name="author" content="Álvaro Jiménez">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Metadatos Open Graph para compartir en redes -->
+  <meta property="og:title" content="Álvaro Jiménez — Desarrollador y Diseñador de Videojuegos">
+  <meta property="og:description" content="Videojuegos publicados, TFG centrado en accesibilidad y prácticas universitarias de programación y diseño de videojuegos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+
+  <title>Álvaro Jiménez (alvarjim21) — Portafolio de Videojuegos</title>
+
+  <!-- Favicon minimalista en SVG inline (sin archivos externos) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23262626' stroke-width='2'/%3E%3Ctext x='15' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='700' fill='%234ADE80'%3EA%3C/text%3E%3Ctext x='35' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='700' fill='%23FB923C'%3EJ%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografías de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos separada -->
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
 </head>
 <body>
-    <h1>¡Hello World!</h1>
-    <p>Mi página de GitHub Pages ya está funcionando correctamente.</p>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- NAVBAR -->
+  <header class="site-header" id="cabecera">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a href="#inicio" class="brand" aria-label="Álvaro Jiménez, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__dot brand__dot--green"></span>
+          <span class="brand__dot brand__dot--orange"></span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Álvaro Jiménez</span>
+          <span class="brand__handle">alvarjim21</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <svg class="nav-toggle__icon nav-toggle__icon--open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+        <svg class="nav-toggle__icon nav-toggle__icon--close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link is-active" href="#inicio">Inicio</a></li>
+        <li><a class="nav-link" href="#juegos">Juegos Principales</a></li>
+        <li><a class="nav-link" href="#practicas">Prácticas de Carrera</a></li>
+        <li><a class="nav-link" href="#sobre-mi">Sobre Mí / Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">Portafolio · Desarrollo de Videojuegos</p>
+          <h1 class="hero__title" id="hero-title">Álvaro Jiménez</h1>
+          <p class="hero__subtitle">
+            <span class="accent-green">Desarrollador</span>
+            <span class="hero__sep" aria-hidden="true">y</span>
+            <span class="accent-orange">Diseñador</span>
+            <span>de Videojuegos</span>
+          </p>
+          <p class="hero__description">
+            Bienvenido a mi espacio personal en GitHub Pages. Aquí recojo mis videojuegos
+            publicados en itch.io, mi Trabajo de Fin de Grado en desarrollo centrado en la
+            accesibilidad y las prácticas realizadas durante la carrera universitaria.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#juegos" class="btn btn--primary">
+              <span>Ver Juegos Principales</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#practicas" class="btn btn--outline">
+              <span>Ver Prácticas</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__panel reveal" aria-label="Resumen rápido del portafolio">
+          <div class="spec-list">
+            <div class="spec-item">
+              <span class="spec-item__label">Enfoque actual</span>
+              <span class="spec-item__value spec-item__value--green">TFG · Accesibilidad y Usabilidad</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item__label">Juegos destacados</span>
+              <span class="spec-item__value">4 proyectos <span class="spec-item__muted">(3 publicados · 1 TFG)</span></span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item__label">Prácticas de carrera</span>
+              <span class="spec-item__value">6 repositorios <span class="spec-item__muted">(PC y móviles)</span></span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item__label">Formatos</span>
+              <span class="spec-item__value spec-item__value--orange">2D · 3D · Realidad Virtual (VR)</span>
+            </div>
+          </div>
+          <div class="hero__panel-links">
+            <a href="https://github.com/alvarjim21" class="inline-social" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de alvarjim21">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+              </svg>
+              <span>github.com/alvarjim21</span>
+            </a>
+            <a href="https://alvarjim.itch.io/" class="inline-social" target="_blank" rel="noopener noreferrer" aria-label="Perfil de itch.io de alvarjim">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.13 2.5 1.25 6.86c-.28.76-.06 1.98.66 2.58.59.49 1.43.7 2.13.49.76-.23 1.24-.85 1.46-1.45.22.6.7 1.22 1.46 1.45.7.21 1.54 0 2.13-.49.25-.21.45-.48.59-.78.14.3.34.57.59.78.59.49 1.43.7 2.13.49.76-.23 1.24-.85 1.46-1.45.22.6.7 1.22 1.46 1.45.7.21 1.54 0 2.13-.49.25-.21.45-.48.59-.78.14.3.34.57.59.78.59.49 1.43.7 2.13.49.76-.23 1.24-.85 1.46-1.45.22.6.7 1.22 1.46 1.45.7.21 1.54 0 2.13-.49.72-.6.94-1.82.66-2.58L20.87 2.5H3.13ZM3.5 11.4v8.28c0 1.01.81 1.82 1.82 1.82h13.36c1.01 0 1.82-.81 1.82-1.82V11.4c-.56.25-1.19.37-1.82.34-.77-.04-1.5-.33-2.08-.83-.58.5-1.31.79-2.08.83-.77-.04-1.5-.33-2.08-.83-.14.12-.29.23-.44.33-.15-.1-.3-.21-.44-.33-.58.5-1.31.79-2.08.83-.77-.04-1.5-.33-2.08-.83-.58.5-1.31.79-2.08.83-.63.03-1.26-.09-1.82-.34Zm5.25 2.35h6.5v1.6h-2.1v2.6h2.25v1.6H8.6v-1.6h2.25v-2.6h-2.1v-1.6Z"></path>
+              </svg>
+              <span>alvarjim.itch.io</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- JUEGOS PRINCIPALES -->
+    <section class="section section--alt" id="juegos" aria-labelledby="juegos-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker section-kicker--green">01 · Destacados</p>
+          <h2 class="section-title section-title--green" id="juegos-title">Juegos Principales</h2>
+          <p class="section-subtitle">
+            Títulos publicados en itch.io y mi Trabajo de Fin de Grado en desarrollo activo.
+          </p>
+        </header>
+
+        <div class="games-grid">
+          <!-- JUEGO 1: PROYECT Z -->
+          <article class="game-card game-card--green reveal">
+            <div class="game-card__media game-card__media--ambient" style="--media-bg: url('assets/proyect-z.png');">
+              <img src="assets/proyect-z.png" alt="Cartel oficial de Proyect Z" class="is-contain is-poster" width="778" height="1080" loading="lazy" decoding="async">
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__meta">
+                <span class="status-badge status-badge--published"><span class="status-badge__dot" aria-hidden="true"></span>Publicado en itch.io</span>
+                <span class="game-card__index" aria-hidden="true">01</span>
+              </div>
+              <h3 class="game-card__title">Proyect Z</h3>
+              <div class="game-card__role">
+                <p class="role-label role-label--green">Mi rol y trabajo</p>
+                <p>Programador del jugador y enemigos y sistemas principales del juego. Diseño del sistema de mejoras y elección de equipamiento. Diseño artístico del personaje principal con su trasfondo y del escenario.</p>
+              </div>
+              <ul class="tag-list" aria-label="Etiquetas clave de Proyect Z">
+                <li class="tag">Unity</li>
+                <li class="tag">3D</li>
+                <li class="tag">Programación</li>
+                <li class="tag">Diseño de sistemas</li>
+                <li class="tag">Dirección artística</li>
+              </ul>
+              <div class="game-card__footer">
+                <a href="https://iberiansecrets.itch.io/proyect-z" class="btn btn--card btn--card-green" target="_blank" rel="noopener noreferrer" aria-label="Ver Proyect Z en itch.io">
+                  <span>Ver en itch.io</span>
+                  <svg class="btn__arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- JUEGO 2: SIMULADOR DE REFLEJOS -->
+          <article class="game-card game-card--orange reveal">
+            <div class="game-card__media game-card__media--pure-black">
+              <img src="assets/simulador-reflejos.jpg" alt="Pantalla de título de Juego de reflejos" class="is-contain is-padded" width="1438" height="802" loading="lazy" decoding="async">
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__meta">
+                <span class="status-badge status-badge--published"><span class="status-badge__dot" aria-hidden="true"></span>Publicado en itch.io (VR)</span>
+                <span class="game-card__index" aria-hidden="true">02</span>
+              </div>
+              <h3 class="game-card__title">Simulador de reflejos</h3>
+              <div class="game-card__role">
+                <p class="role-label role-label--orange">Mi rol y trabajo</p>
+                <p>Desarrollo individual completo y programación de las mecánicas para realidad virtual.</p>
+              </div>
+              <ul class="tag-list" aria-label="Etiquetas clave de Simulador de reflejos">
+                <li class="tag">Realidad Virtual (VR)</li>
+                <li class="tag">Desarrollo individual</li>
+                <li class="tag">Mecánicas</li>
+                <li class="tag">Programación</li>
+              </ul>
+              <div class="game-card__footer">
+                <a href="https://alvarjim.itch.io/juego-de-reflejos" class="btn btn--card btn--card-orange" target="_blank" rel="noopener noreferrer" aria-label="Ver Simulador de reflejos en itch.io">
+                  <span>Ver en itch.io</span>
+                  <svg class="btn__arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- JUEGO 3: MANUFACTURING -->
+          <article class="game-card game-card--orange reveal">
+            <div class="game-card__media game-card__media--ambient" style="--media-bg: url('assets/manufacturing.png');">
+              <img src="assets/manufacturing.png" alt="Logotipo de Manufacturing" class="is-contain is-poster" width="630" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__meta">
+                <span class="status-badge status-badge--published"><span class="status-badge__dot" aria-hidden="true"></span>Publicado en itch.io</span>
+                <span class="game-card__index" aria-hidden="true">03</span>
+              </div>
+              <h3 class="game-card__title">Manufacturing</h3>
+              <div class="game-card__role">
+                <p class="role-label role-label--orange">Mi rol y trabajo</p>
+                <p>Diseño narrativo y creación del contexto e historia del videojuego dentro del equipo.</p>
+              </div>
+              <ul class="tag-list" aria-label="Etiquetas clave de Manufacturing">
+                <li class="tag">Unity</li>
+                <li class="tag">2D · Puzles</li>
+                <li class="tag">Diseño narrativo</li>
+                <li class="tag">Game Jam</li>
+              </ul>
+              <div class="game-card__footer">
+                <a href="https://reibax.itch.io/manufacturing" class="btn btn--card btn--card-orange" target="_blank" rel="noopener noreferrer" aria-label="Ver Manufacturing en itch.io">
+                  <span>Ver en itch.io</span>
+                  <svg class="btn__arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- JUEGO 4: DISTANT PROMISES (TFG) -->
+          <article class="game-card game-card--green reveal">
+            <div class="game-card__media game-card__media--ambient" style="--media-bg: url('assets/distant-promises.png');">
+              <img src="assets/distant-promises.png" alt="Logotipo de Distant Promises" class="is-contain is-poster" width="500" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__meta">
+                <span class="status-badge status-badge--dev"><span class="status-badge__dot" aria-hidden="true"></span>En desarrollo (TFG)</span>
+                <span class="game-card__index" aria-hidden="true">04</span>
+              </div>
+              <h3 class="game-card__title">Distant Promises</h3>
+              <div class="game-card__role">
+                <p class="role-label role-label--green">Mi rol y trabajo</p>
+                <p>Diseño y desarrollo de un videojuego centrado en la usabilidad y accesibilidad. Implementación de sistemas de configuración y personalización de la experiencia de juego. Integración de opciones de accesibilidad visual, auditiva y de interacción.</p>
+              </div>
+              <ul class="tag-list" aria-label="Etiquetas clave de Distant Promises">
+                <li class="tag">TFG</li>
+                <li class="tag">Unity</li>
+                <li class="tag">Accesibilidad</li>
+                <li class="tag">Usabilidad</li>
+                <li class="tag">Personalización</li>
+              </ul>
+              <div class="game-card__footer">
+                <a href="https://github.com/alvarjim21/PuzzleGame_TFG" class="btn btn--card btn--card-green" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio de Distant Promises en GitHub">
+                  <span>Ver en GitHub</span>
+                  <svg class="btn__arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRÁCTICAS DE CARRERA -->
+    <section class="section" id="practicas" aria-labelledby="practicas-title">
+      <div class="container">
+        <header class="section-header section-header--split reveal">
+          <div>
+            <p class="section-kicker section-kicker--orange">02 · Formación Universitaria</p>
+            <h2 class="section-title section-title--orange" id="practicas-title">Prácticas Realizadas en la Carrera</h2>
+            <p class="section-subtitle">
+              Prototipos y proyectos académicos de programación, diseño de juegos y aplicaciones móviles.
+              <span class="subtitle-note">Algunos repositorios pueden requerir permisos si aún están en privado.</span>
+            </p>
+          </div>
+        </header>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar prácticas por área">
+          <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos <span class="filter-btn__count">6</span></button>
+          <button type="button" class="filter-btn" data-filter="programacion" aria-pressed="false">Programación <span class="filter-btn__count">5</span></button>
+          <button type="button" class="filter-btn" data-filter="diseno" aria-pressed="false">Diseño <span class="filter-btn__count">5</span></button>
+          <button type="button" class="filter-btn" data-filter="moviles" aria-pressed="false">Móviles <span class="filter-btn__count">3</span></button>
+          <p class="filter-status" id="filter-status" aria-live="polite">Mostrando 6 de 6 prácticas</p>
+        </div>
+
+        <div class="practices-grid" id="practices-grid">
+          <!-- PRÁCTICA 1: SHREK -->
+          <article class="practice-card reveal" data-categories="programacion" data-gallery>
+            <div class="practice-card__media">
+              <img src="assets/shrek-juego.jpg" alt="Captura de Shrek: The Adventure: The Game" class="practice-slide is-active" data-slide="juego" width="1279" height="717" loading="lazy" decoding="async">
+              <img src="assets/shrek-inicio.jpg" alt="Pantalla de inicio de Shrek: The Adventure: The Game" class="practice-slide" data-slide="inicio" width="1268" height="708" loading="lazy" decoding="async" hidden>
+            </div>
+            <div class="practice-card__body">
+              <div class="shot-switcher" role="group" aria-label="Cambiar captura de Shrek">
+                <button type="button" class="shot-btn is-active" data-shot="juego" aria-pressed="true">Juego</button>
+                <button type="button" class="shot-btn" data-shot="inicio" aria-pressed="false">Inicio</button>
+              </div>
+              <div class="practice-card__top">
+                <span class="practice-card__num">01</span>
+                <ul class="practice-card__cats"><li class="mini-tag mini-tag--green">Programación</li></ul>
+              </div>
+              <h3 class="practice-card__title">Shrek: The Adventure: The Game</h3>
+              <p class="practice-card__role">Desarrollo de puzles y mecánicas.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/ReibaxL/Shrek-The-Adventure-The-Game" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRÁCTICA 2: MARCIANITOS -->
+          <article class="practice-card reveal" data-categories="programacion diseno">
+            <div class="practice-card__media practice-card__media--ambient" style="--media-bg: url('assets/marcianitos.jpg');">
+              <img src="assets/marcianitos.jpg" alt="Captura de Marcianitos" width="800" height="599" loading="lazy" decoding="async">
+            </div>
+            <div class="practice-card__body">
+              <div class="practice-card__top">
+                <span class="practice-card__num">02</span>
+                <ul class="practice-card__cats">
+                  <li class="mini-tag mini-tag--green">Programación</li>
+                  <li class="mini-tag mini-tag--orange">Diseño</li>
+                </ul>
+              </div>
+              <h3 class="practice-card__title">Marcianitos</h3>
+              <p class="practice-card__role">Diseño de mecánicas y programación del videojuego completo.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/cchrusta/Practica-PA" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRÁCTICA 3: HANABI TANKS -->
+          <article class="practice-card reveal" data-categories="diseno">
+            <div class="practice-card__media practice-card__media--empty" aria-hidden="true">
+              <span class="practice-placeholder__label">03 · Captura pendiente</span>
+            </div>
+            <div class="practice-card__body">
+              <div class="practice-card__top">
+                <span class="practice-card__num">03</span>
+                <ul class="practice-card__cats"><li class="mini-tag mini-tag--orange">Diseño</li></ul>
+              </div>
+              <h3 class="practice-card__title">Hanabi Tanks</h3>
+              <p class="practice-card__role">Diseño de niveles y mecánicas, y traductor del juego.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/Laser-Beam-Studios/Hanabi-Tanks" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRÁCTICA 4: TRIVIAL -->
+          <article class="practice-card reveal" data-categories="programacion diseno moviles">
+            <div class="practice-card__media practice-card__media--empty" aria-hidden="true">
+              <span class="practice-placeholder__label">04 · Captura pendiente</span>
+            </div>
+            <div class="practice-card__body">
+              <div class="practice-card__top">
+                <span class="practice-card__num">04</span>
+                <ul class="practice-card__cats">
+                  <li class="mini-tag mini-tag--green">Programación</li>
+                  <li class="mini-tag mini-tag--orange">Diseño</li>
+                  <li class="mini-tag">Móviles</li>
+                </ul>
+              </div>
+              <h3 class="practice-card__title">Trivial</h3>
+              <p class="practice-card__role">Diseño de preguntas de deportes y diseño de transiciones del menú; programación de la pantalla de ranking.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/Splatboy32/aplicacionesmoviles_trivial" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRÁCTICA 5: "FLAPPY BIRD" -->
+          <article class="practice-card reveal" data-categories="programacion diseno moviles">
+            <div class="practice-card__media practice-card__media--empty" aria-hidden="true">
+              <span class="practice-placeholder__label">05 · Captura pendiente</span>
+            </div>
+            <div class="practice-card__body">
+              <div class="practice-card__top">
+                <span class="practice-card__num">05</span>
+                <ul class="practice-card__cats">
+                  <li class="mini-tag mini-tag--green">Programación</li>
+                  <li class="mini-tag mini-tag--orange">Diseño</li>
+                  <li class="mini-tag">Móviles</li>
+                </ul>
+              </div>
+              <h3 class="practice-card__title">&ldquo;Flappy Bird&rdquo;</h3>
+              <p class="practice-card__role">Diseño de juego y programación del menú de ranking.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/Splatboy32/aplicacionesmoviles_casual" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRÁCTICA 6: SPACE JUMPS -->
+          <article class="practice-card reveal" data-categories="programacion diseno moviles">
+            <div class="practice-card__media practice-card__media--empty" aria-hidden="true">
+              <span class="practice-placeholder__label">06 · Captura pendiente</span>
+            </div>
+            <div class="practice-card__body">
+              <div class="practice-card__top">
+                <span class="practice-card__num">06</span>
+                <ul class="practice-card__cats">
+                  <li class="mini-tag mini-tag--green">Programación</li>
+                  <li class="mini-tag mini-tag--orange">Diseño</li>
+                  <li class="mini-tag">Móviles</li>
+                </ul>
+              </div>
+              <h3 class="practice-card__title">Space Jumps</h3>
+              <p class="practice-card__role">Diseño de juego y mecánicas, programación del jugador y pantalla de ranking.</p>
+              <div class="practice-card__footer">
+                <a href="https://github.com/Splatboy32/aplicacionesmoviles_libre" class="practice-link" target="_blank" rel="noopener noreferrer">
+                  <span>Ver repositorio</span>
+                  <svg class="practice-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section section--alt" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-intro reveal">
+            <p class="section-kicker section-kicker--green">03 · Perfil</p>
+            <h2 class="section-title section-title--green" id="sobre-mi-title">Sobre Mí y Contacto</h2>
+            <p class="about-text">
+              Soy <strong>Álvaro Jiménez</strong>, desarrollador y diseñador de videojuegos con experiencia trabajando tanto en solitario como en equipo. Me interesa unir una base sólida de programación de sistemas y gameplay con un diseño cuidado, narrativo y accesible para todo tipo de jugadores.
+            </p>
+            <p class="about-text">
+              Actualmente estoy desarrollando mi Trabajo de Fin de Grado, <em>Distant Promises</em>, explorado desde la usabilidad y la personalización visual, auditiva y de interacción.
+            </p>
+            <div class="about-cta">
+              <a href="https://github.com/alvarjim21" class="btn btn--primary" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://alvarjim.itch.io/" class="btn btn--outline-orange" target="_blank" rel="noopener noreferrer">itch.io</a>
+            </div>
+          </div>
+
+          <div class="skills-grid reveal" aria-label="Áreas fuertes">
+            <article class="skill-card skill-card--green">
+              <div>
+                <h3 class="skill-card__title">Programación de gameplay y sistemas</h3>
+                <p class="skill-card__desc">Controlador de jugador, IA de enemigos, sistemas principales y rankings.</p>
+              </div>
+            </article>
+            <article class="skill-card skill-card--orange">
+              <div>
+                <h3 class="skill-card__title">Diseño de mecánicas y niveles</h3>
+                <p class="skill-card__desc">Progresión, puzles, sistemas de mejoras, equipamiento y flujo de juego.</p>
+              </div>
+            </article>
+            <article class="skill-card skill-card--green">
+              <div>
+                <h3 class="skill-card__title">Diseño narrativo</h3>
+                <p class="skill-card__desc">Creación de trasfondo, ambientación, historia y coherencia del mundo.</p>
+              </div>
+            </article>
+            <article class="skill-card skill-card--orange">
+              <div>
+                <h3 class="skill-card__title">Realidad Virtual (VR)</h3>
+                <p class="skill-card__desc">Implementación de interacciones inmersivas y mecánicas adaptadas a VR.</p>
+              </div>
+            </article>
+            <article class="skill-card skill-card--green skill-card--wide">
+              <div>
+                <h3 class="skill-card__title">Accesibilidad y Usabilidad</h3>
+                <p class="skill-card__desc">Configuración personalizable y opciones visuales, auditivas y de interacción para experiencias inclusivas.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__copy">&copy; <span id="current-year">2026</span> Álvaro Jiménez (<span class="accent-green">alvarjim21</span>)</p>
+        <p class="footer__note">Portafolio de desarrollo y diseño de videojuegos.</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://github.com/alvarjim21" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://alvarjim.itch.io/" class="footer__link" target="_blank" rel="noopener noreferrer">itch.io</a>
+        <a href="#inicio" class="footer__top">Arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lógica interactiva -->
+  <script src="script.js" defer></script>
 </body>
 </html>
